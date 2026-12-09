@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#05070d">
-  <title>Dashboard | Soezy</title>
+  <title>Dashboard | Retsu</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -16,7 +16,7 @@
   <div class="dashboard-loader" data-dashboard-loader role="status" aria-live="polite">
     <div class="loader-avatar-wrap">
       <div class="loader-orbit"></div>
-      <span class="loader-avatar" data-bot-avatar>S</span>
+      <span class="loader-avatar" data-bot-avatar>R</span>
     </div>
     <strong>Loading Dashboard</strong>
     <span data-loader-copy>Syncing your servers and premium status</span>
@@ -26,7 +26,7 @@
   <div class="dash-shell is-hidden" data-dashboard-shell>
     <aside class="rail-sidebar" data-sidebar>
       <a class="rail-back" href="/" aria-label="Back to home" title="Back to home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></a>
-      <div class="rail-logo brand-mark" data-bot-avatar>S</div>
+      <div class="rail-logo brand-mark" data-bot-avatar>R</div>
       <div class="rail-divider"></div>
       <div class="server-rail scrollbar-none" data-server-rail></div>
       <button class="rail-avatar" data-sidebar-avatar type="button" title="Profile">S</button>
@@ -36,7 +36,7 @@
       <div class="guild-identity">
         <i data-sidebar-guild-icon>S</i>
         <span>
-          <b data-sidebar-guild-name>Soezy</b>
+          <b data-sidebar-guild-name>Retsu</b>
           <small data-sidebar-guild-meta>Server settings</small>
         </span>
       </div>
@@ -118,7 +118,7 @@
           <div class="summary-copy">
             <span class="kicker">Your servers</span>
             <h2>Pick a server.</h2>
-            <p>Ready when you are, <b data-user-name>User</b>. Choose a server to configure Soezy.</p>
+            <p>Ready when you are, <b data-user-name>User</b>. Choose a server to configure Retsu.</p>
             <div class="home-stat-line">
               <span>Total <b data-user-total>0</b></span>
               <span>Manageable <b data-user-manageable>0</b></span>
@@ -136,7 +136,7 @@
         <div class="home-section-head">
           <div>
             <h2>Your Servers</h2>
-            <p>Configure servers where Soezy is already installed, or invite it to the rest.</p>
+            <p>Configure servers where Retsu is already installed, or invite it to the rest.</p>
           </div>
           <select data-guild-select aria-label="Select server"></select>
         </div>
@@ -150,7 +150,7 @@
           <div class="summary-copy">
             <span class="kicker">Server Settings</span>
             <h2 data-server-name>Select a server</h2>
-            <p data-server-meta>Choose a manageable Discord server to configure Soezy modules.</p>
+            <p data-server-meta>Choose a manageable Discord server to configure Retsu modules.</p>
           </div>
           <div class="score-pill"><span data-security-score>--</span><small>Security</small></div>
         </section>
@@ -250,7 +250,7 @@
           <div class="panel-head"><div><h2>Welcomer</h2><p>Embeds, variables, preview, images, and auto-delete timers.</p></div><span class="server-badge">Live Preview</span></div>
           <div class="dash-grid two">
             <article class="control-card"><label class="toggle-row"><span><b>Enable Welcome</b><small>Send a join message</small></span><input type="checkbox" data-bind="welcome.enabled"></label><label>Channel ID<input data-bind="welcome.channel" placeholder="Channel ID"></label><label>Title<input data-bind="welcome.title" placeholder="Welcome to {server}"></label><label>Message<textarea data-bind="welcome.message" rows="5"></textarea></label><label>Background Image URL<input data-bind="welcome.image" placeholder="https://..."></label><label>Auto Delete Seconds<input type="number" min="0" data-bind="welcome.autoDelete"></label></article>
-            <article class="preview-card"><span>Discord Preview</span><h3 data-welcome-title>Welcome to Soezy</h3><p data-welcome-message>Welcome {user} to {server}!</p><small data-welcome-footer>Variables: {user}, {server}, {membercount}</small></article>
+            <article class="preview-card"><span>Discord Preview</span><h3 data-welcome-title>Welcome to Retsu</h3><p data-welcome-message>Welcome {user} to {server}!</p><small data-welcome-footer>Variables: {user}, {server}, {membercount}</small></article>
           </div>
         </section>
 
@@ -275,13 +275,13 @@
               </div>
               <div class="player-controls"><label>Default Volume<input type="range" min="0" max="100" data-bind="music.defaultVolume"><output data-output-for="music.defaultVolume"></output></label></div>
             </div>
-            <div class="queue-list"><label class="toggle-row"><span><b>Enable Music</b><small>Music commands available</small></span><input type="checkbox" data-bind="music.enabled"></label><label class="toggle-row"><span><b>24/7 Mode</b><small>Keep Soezy in voice when enabled</small></span><input type="checkbox" data-bind="music.twentyFourSeven"></label><span>Auto-leave follows bot runtime settings when 24/7 mode is off.</span></div>
+            <div class="queue-list"><label class="toggle-row"><span><b>Enable Music</b><small>Music commands available</small></span><input type="checkbox" data-bind="music.enabled"></label><label class="toggle-row"><span><b>24/7 Mode</b><small>Keep Retsu in voice when enabled</small></span><input type="checkbox" data-bind="music.twentyFourSeven"></label><span>Auto-leave follows bot runtime settings when 24/7 mode is off.</span></div>
           </article>
         </section>
 
         <section class="panel" data-panel-view="customRoles">
           <div class="panel-head"><div><h2>Custom Role</h2><p>Self-managed role limits and identity previews.</p></div></div>
-          <div class="dash-grid two"><article class="control-card"><label class="toggle-row"><span><b>Enable Custom Roles</b><small>Let users manage identity roles</small></span><input type="checkbox" data-bind="customRoles.enabled"></label><label>Max Roles<input type="range" min="1" max="10" data-bind="customRoles.maxRoles"><output data-output-for="customRoles.maxRoles"></output></label></article><article class="role-preview"><span class="role-chip">Soezy Elite</span><span class="role-chip blue">Cyber Staff</span><span class="role-chip red">Security Core</span></article></div>
+          <div class="dash-grid two"><article class="control-card"><label class="toggle-row"><span><b>Enable Custom Roles</b><small>Let users manage identity roles</small></span><input type="checkbox" data-bind="customRoles.enabled"></label><label>Max Roles<input type="range" min="1" max="10" data-bind="customRoles.maxRoles"><output data-output-for="customRoles.maxRoles"></output></label></article><article class="role-preview"><span class="role-chip">Retsu Elite</span><span class="role-chip blue">Cyber Staff</span><span class="role-chip red">Security Core</span></article></div>
         </section>
 
         <section class="panel" data-panel-view="verification">
